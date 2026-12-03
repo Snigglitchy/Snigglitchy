@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "window_days": 30,
   "repos": {
     "synapse": {
@@ -46,7 +46,7 @@
       "repo": "cortexgarden",
       "commits": 0,
       "weeks": [
-        3,
+        0,
         0,
         0,
         0,
